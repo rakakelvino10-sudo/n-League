@@ -1,0 +1,49 @@
+{
+  "season": 10,
+  "standings": [
+    {"name": "Qavrix", "mp": null, "gd": null, "pts": null},
+    {"name": "Tolmen", "mp": null, "gd": null, "pts": null},
+    {"name": "Brazuk", "mp": null, "gd": null, "pts": null},
+    {"name": "Nyvel", "mp": null, "gd": null, "pts": null},
+    {"name": "Dorkis", "mp": null, "gd": null, "pts": null},
+    {"name": "Xelmar", "mp": null, "gd": null, "pts": null},
+    {"name": "Pyrone", "mp": null, "gd": null, "pts": null},
+    {"name": "Wuzak", "mp": null, "gd": null, "pts": null},
+    {"name": "Lomdre", "mp": null, "gd": null, "pts": null},
+    {"name": "Ketrav", "mp": null, "gd": null, "pts": null}
+  ],
+  "scorers": [
+    {"name": "Xelmar", "mp": null, "g": null},
+    {"name": "Qavrix", "mp": null, "g": null},
+    {"name": "Nyvel", "mp": null, "g": null},
+    {"name": "Tolmen", "mp": null, "g": null},
+    {"name": "Wuzak", "mp": null, "g": null},
+    {"name": "Brazuk", "mp": null, "g": null},
+    {"name": "Ketrav", "mp": null, "g": null},
+    {"name": "Dorkis", "mp": null, "g": null},
+    {"name": "Lomdre", "mp": null, "g": null},
+    {"name": "Pyrone", "mp": null, "g": null}
+  ],
+  "champs": [
+    {"season": 1, "champion": "Tolmen", "runner": "Qavrix", "pts": null},
+    {"season": 2, "champion": "Qavrix", "runner": "Brazuk", "pts": null},
+    {"season": 3, "champion": "Brazuk", "runner": "Tolmen", "pts": null},
+    {"season": 4, "champion": "Qavrix", "runner": "Nyvel", "pts": null},
+    {"season": 5, "champion": "Nyvel", "runner": "Qavrix", "pts": null},
+    {"season": 6, "champion": "Dorkis", "runner": "Xelmar", "pts": null},
+    {"season": 7, "champion": "Xelmar", "runner": "Dorkis", "pts": null},
+    {"season": 8, "champion": "Qavrix", "runner": "Xelmar", "pts": null},
+    {"season": 9, "champion": "Tolmen", "runner": "Pyrone", "pts": null}
+  ],
+  "hist": [
+    {"season": 1, "top": [{"name": "Brazuk", "g": null}, {"name": "Tolmen", "g": null}, {"name": "Qavrix", "g": null}]},
+    {"season": 2, "top": [{"name": "Qavrix", "g": null}, {"name": "Nyvel", "g": null}, {"name": "Brazuk", "g": null}]},
+    {"season": 3, "top": [{"name": "Tolmen", "g": null}, {"name": "Wuzak", "g": null}, {"name": "Brazuk", "g": null}]},
+    {"season": 4, "top": [{"name": "Nyvel", "g": null}, {"name": "Qavrix", "g": null}, {"name": "Dorkis", "g": null}]},
+    {"season": 5, "top": [{"name": "Qavrix", "g": null}, {"name": "Nyvel", "g": null}, {"name": "Ketrav", "g": null}]},
+    {"season": 6, "top": [{"name": "Xelmar", "g": null}, {"name": "Dorkis", "g": null}, {"name": "Lomdre", "g": null}]},
+    {"season": 7, "top": [{"name": "Dorkis", "g": null}, {"name": "Xelmar", "g": null}, {"name": "Pyrone", "g": null}]},
+    {"season": 8, "top": [{"name": "Xelmar", "g": null}, {"name": "Qavrix", "g": null}, {"name": "Wuzak", "g": null}]},
+    {"season": 9, "top": [{"name": "Wuzak", "g": null}, {"name": "Tolmen", "g": null}, {"name": "Xelmar", "g": null}]}
+  ]
+}
